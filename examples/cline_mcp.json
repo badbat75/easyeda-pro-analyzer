@@ -1,0 +1,13 @@
+{
+  "mcp": {
+    "servers": {
+      "easyeda-pro-analyzer": {
+        "command": "node",
+        "args": [
+          "C:/Users/emili/OneDrive/Documents/EasyEDA-Pro/easyeda-pro-analyzer/dist/index.js"
+        ],
+        "type": "stdio"
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "easyeda-pro-analyzer",
+  "version": "1.0.0",
+  "description": "MCP server for analyzing EasyEDA Pro .eprj project files - components, nets, connections, BOM",
+  "main": "dist/index.js",
+  "bin": {
+    "easyeda-pro-analyzer": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "easyeda",
+    "pcb",
+    "schematic",
+    "mcp",
+    "eda"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "better-sqlite3": "^11.10.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
